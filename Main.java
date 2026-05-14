@@ -1,12 +1,18 @@
+import java.util.List;
+
+import services.UsersServices;
+import models.Users;
 import utils.DBConnection;
 
 public class Main {
     public static void main(String[] args) {
         try {
-            DBConnection.connect();
-            System.out.println("Connection successful!");
+            Users user = new Users(null, "Jack", "jack@example.com");
+            //UsersServices.save(user);
+            List<Users> users = UsersServices.findAll();
+            System.out.println(user);
         } catch (Exception e) {
-            System.err.println("Connection failed: " + e.getMessage());
+            System.err.println(e.getMessage());
         }
     }
 }
