@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class DBConnection {
     public static Connection connect() throws Exception {
         // 1. PostgreSQL Database Name
-        String database = "bdtd2"; 
+        String database = "frameworktest"; // Change this to your actual database name
         
         // 2. Updated URL for PostgreSQL
         // Standard format: jdbc:postgresql://host:port/database
